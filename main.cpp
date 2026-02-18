@@ -9,7 +9,7 @@ int main(){
   cout << "? ";
   cin >> input;
 
-  if( input == "help" ){
+  if( input == "help" )
     cout << "Hi!\n";
     cout << "Options:\nadd\nsubtract\nmultiply\ndivide\nhelp\nquit\n";
   }
